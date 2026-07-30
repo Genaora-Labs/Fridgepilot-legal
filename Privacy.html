@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — FridgePilot</title>
+  <style>
+    :root {
+      --accent: #1DB954;
+      --accent-dark: #16A34A;
+      --text: #1a1a1a;
+      --text-muted: #666;
+      --bg: #fafafa;
+      --card: #ffffff;
+      --border: #e5e5e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px 30px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      border-radius: 18px;
+      font-size: 34px;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 20px rgba(29, 185, 84, 0.25);
+    }
+    h1 {
+      font-size: 30px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      letter-spacing: -0.5px;
+    }
+    .brand-accent { color: var(--accent); }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin: 4px 0 0;
+    }
+    .effective {
+      display: inline-block;
+      background: rgba(29, 185, 84, 0.1);
+      color: var(--accent-dark);
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 12px;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 36px 0 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    h2:first-of-type { border-top: none; padding-top: 0; }
+    p, li {
+      font-size: 15px;
+      color: #333;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 16px;
+    }
+    li { margin: 6px 0; }
+    a { color: var(--accent-dark); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .card.warn {
+      background: #FEF9E7;
+      border-color: #F3D77E;
+    }
+    .card.good {
+      background: #ECFDF5;
+      border-color: #86EFAC;
+    }
+    .card strong { color: var(--text); }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 50px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--text-muted); }
+    .contact-box {
+      background: linear-gradient(135deg, rgba(29, 185, 84, 0.06), rgba(29, 185, 84, 0.12));
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .contact-box .email {
+      display: inline-block;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-top: 6px;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 20px 16px 60px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">🧊</div>
+      <h1>Privacy <span class="brand-accent">Policy</span></h1>
+      <p class="subtitle">FridgePilot &middot; by Genaora Labs</p>
+      <span class="effective">Effective 29 July 2026</span>
+    </header>
+
+    <p>This privacy policy applies to the <strong>FridgePilot</strong> app for mobile devices, together with any related services operated by <strong>Genaora Labs</strong> (collectively, the "Application"). Genaora Labs is hereby referred to as the "Service Provider".</p>
+
+    <h2>Information Collection and Use</h2>
+    <p>The Application collects only the information you provide directly, and only when you choose to create an account or sign in. This may include:</p>
+    <ul>
+      <li>Your name</li>
+      <li>Your email address</li>
+      <li>Content you create in the App: fridge items, shopping notes, receipts, meals, and preferences</li>
+    </ul>
+    <div class="card good">
+      <strong>✅ We do NOT collect:</strong>
+      <ul>
+        <li>Your IP address</li>
+        <li>Analytics or usage tracking data</li>
+        <li>Advertising identifiers</li>
+        <li>Location data</li>
+        <li>Contacts, calendar, or other personal information on your device</li>
+      </ul>
+    </div>
+    <p>If you use the Application without signing in, <strong>no information is transmitted to any server</strong>. All your data stays on your device.</p>
+
+    <h2>📷 Camera and On-Device Processing</h2>
+    <p>The Application requests camera access to scan product barcodes, nutrition labels, and receipts. All image processing (barcode recognition and OCR text extraction) happens <strong>on your device</strong> using Google ML Kit. Camera images are never uploaded, stored, or transmitted to any server.</p>
+
+    <h2>Cookies and Tracking Technologies</h2>
+    <p>The Application does not use cookies, tracking pixels, advertising SDKs, or analytics SDKs.</p>
+
+    <h2>Your Rights</h2>
+    <p>You may request access to, correction of, or deletion of your personal data. To exercise these rights, or to withdraw consent, contact the Service Provider at <a href="mailto:genaora2026@gmail.com">genaora2026@gmail.com</a>. You can also delete your account and all associated cloud data directly in the App via <strong>Profile → Backup &amp; Sync → Delete Account</strong>.</p>
+
+    <h2>California Privacy Rights (CCPA/CPRA)</h2>
+    <p>If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information (the Service Provider does not sell or share personal data), and the right to non-discrimination for exercising these rights. To exercise these rights, contact <a href="mailto:genaora2026@gmail.com">genaora2026@gmail.com</a>.</p>
+
+    <p>The Service Provider may use the email address you provide to send important service notices (such as password reset emails). The Service Provider does <strong>NOT</strong> send marketing communications.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>The Application uses the following third-party services:</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> (Google) — sign-in and account management</li>
+      <li><strong>Cloud Firestore</strong> (Google) — cloud backup of your app data when signed in</li>
+      <li><strong>Google Sign-In</strong> (Google) — optional sign-in method</li>
+      <li><strong>Google Play Billing</strong> (Google) — subscription and one-time purchases</li>
+      <li><strong>Open Food Facts</strong> — public product database, queried by barcode number only (no personal data sent)</li>
+      <li><strong>TheMealDB</strong> — public recipe database (no personal data sent)</li>
+    </ul>
+    <p>Each service has its own privacy policy:</p>
+    <ul>
+      <li>Google services: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Open Food Facts: <a href="https://openfoodfacts.org/privacy" target="_blank" rel="noopener">openfoodfacts.org/privacy</a></li>
+      <li>TheMealDB: <a href="https://www.themealdb.com/" target="_blank" rel="noopener">themealdb.com</a></li>
+    </ul>
+
+    <h2>International Data Transfers</h2>
+    <p>If you sign in, your data is stored on Google Firebase servers which may be located outside your country of residence, including in the United States. Google Firebase applies appropriate data-transfer safeguards including Standard Contractual Clauses (SCCs) approved by the European Commission.</p>
+
+    <h2>Third-Party Access</h2>
+    <p>Only the data you create in the App (fridge items, meals, shopping data) and your account details (name, email) are transmitted to Firebase when you are signed in, for the sole purpose of backing up your data. The Service Provider does <strong>not</strong> share your data with any third party for marketing, advertising, or resale.</p>
+    <p>The Service Provider may disclose information:</p>
+    <ul>
+      <li>As required by law, such as to comply with a subpoena or similar legal process</li>
+      <li>When they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request</li>
+    </ul>
+
+    <h2>Opt-Out Rights</h2>
+    <p>You can stop all data collection by uninstalling the Application. To delete data already synced to the cloud, use the <strong>"Delete Account"</strong> button inside the App (Profile → Backup &amp; Sync → Delete Account), which permanently deletes your account and all associated data from Firebase immediately.</p>
+
+    <h2>Data Retention Policy</h2>
+    <ul>
+      <li><strong>Local data</strong> (on your device): retained until you uninstall the App or clear its storage</li>
+      <li><strong>Cloud data</strong> (Firebase, only if signed in): retained while your account is active. Deleted permanently and immediately when you tap "Delete Account" in the App</li>
+      <li>The Service Provider does not retain aggregated or anonymized data of any kind</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The Application is not intended for children under 13. The Service Provider does not knowingly collect data from children under 13. If you are a parent or guardian and believe your child has provided personal information, contact the Service Provider at <a href="mailto:genaora2026@gmail.com">genaora2026@gmail.com</a> and the data will be deleted immediately.</p>
+
+    <h2>Security</h2>
+    <p>The Service Provider takes reasonable precautions to protect your data:</p>
+    <ul>
+      <li>Firebase Authentication handles passwords with industry-standard encryption</li>
+      <li>Data in transit is encrypted (HTTPS/TLS)</li>
+      <li>Data at rest on Firebase servers is encrypted by Google</li>
+      <li>Passwords are never seen or stored by the Service Provider</li>
+    </ul>
+    <div class="card warn">
+      <strong>⚠️ Note:</strong> No system is 100% secure. Please use a strong, unique password.
+    </div>
+
+    <h2>Data Breach Notification</h2>
+    <p>If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including UK GDPR and EU GDPR, providing information about the nature of the breach and the steps being taken to address it.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>The Service Provider may update this Privacy Policy from time to time. Users will be notified of material changes by posting the updated Privacy Policy with a new effective date within the App. Previous versions are available upon request at <a href="mailto:genaora2026@gmail.com">genaora2026@gmail.com</a>.</p>
+
+    <h2>Your Consent</h2>
+    <p>By using the Application, you consent to this privacy policy. Where processing is based on consent (such as creating an account), you provide that consent by affirmatively opting in. You may withdraw consent at any time by deleting your account and uninstalling the App.</p>
+
+    <div class="contact-box">
+      <div>📧 Questions about privacy?</div>
+      <a href="mailto:genaora2026@gmail.com" class="email">genaora2026@gmail.com</a>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Genaora Labs · United Kingdom<br>
+      Made with 🧊 for people who care about their food.</p>
+    </footer>
+  </div>
+</body>
+</html>
