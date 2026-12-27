@@ -1,8 +1,37 @@
-Delete your FridgePilot account (Genaora)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your FridgePilot account</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { color: #16A34A; }
+  .box { background: #ECFDF5; border: 1px solid #1DB954; border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
+</style>
+</head>
+<body>
+<h1>Delete your FridgePilot account</h1>
+<p>This page explains how to delete your FridgePilot account and data. FridgePilot is published by Genaora.</p>
 
-In the app: Profile → Backup & sync → Delete Account. This permanently deletes your account and all cloud-stored data (fridge items, shopping notes, purchases, meals) immediately.
+<h2>Option 1: Delete in the app</h2>
+<div class="box">
+  Open FridgePilot, then go to <strong>Profile → Backup &amp; sync → Delete account</strong>.
+  This permanently deletes your account and all cloud-stored data straight away.
+</div>
 
-Can't access the app? Email genaora2026@gmail.com from your account email with the subject "Delete my FridgePilot account". We will delete your account and data within 30 days.
+<h2>Option 2: Request deletion by email</h2>
+<p>If you cannot open the app, email <a href="mailto:genaora2026@gmail.com">genaora2026@gmail.com</a> from the email address on your account, with the subject <strong>Delete my FridgePilot account</strong>. We will delete your account and data within 30 days.</p>
 
-Data deleted: name, email, and all backed-up app data.
-Data kept: none. Local data on your device is removed when you uninstall the app.
+<h2>What is deleted</h2>
+<ul>
+  <li>Your name and email address</li>
+  <li>Backed-up fridge items, shopping notes, purchases and meal logs</li>
+</ul>
+
+<h2>What is kept</h2>
+<p>Nothing is kept. Data stored only on your phone is removed when you uninstall the app. Purchase records held by Google Play are managed by Google.</p>
+
+<p><a href="Privacy.html">Privacy Policy</a></p>
+</body>
+</html>
